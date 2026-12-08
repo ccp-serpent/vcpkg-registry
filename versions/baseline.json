@@ -86,7 +86,7 @@
     },
     "carbon-grpc": {
       "baseline": "1.2.1",
-      "port-version": 0
+      "port-version": 1
     },
     "carbon-imageio": {
       "baseline": "2.0.6",
@@ -130,11 +130,11 @@
     },
     "carbon-pdm": {
       "baseline": "2.3.0",
-      "port-version": 0
+      "port-version": 1
     },
     "carbon-pdmprotowrapper": {
       "baseline": "3.1.0",
-      "port-version": 0
+      "port-version": 2
     },
     "carbon-prometheus": {
       "baseline": "4.2.0",
@@ -153,7 +153,7 @@
       "port-version": 0
     },
     "carbon-trinity": {
-      "baseline": "8.0.0",
+      "baseline": "8.3.1",
       "port-version": 0
     },
     "carbon-trinityaudioapi": {
